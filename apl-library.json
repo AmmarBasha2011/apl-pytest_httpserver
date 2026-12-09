@@ -1,20 +1,20 @@
 {
-  "name": "pytest_httpserver",
-  "package": "pytest_httpserver",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_httpserver — مكتبة pytest_httpserver للغة APL للغة APL",
-  "description": "مكتبة pytest_httpserver للغة APL. كلمات عربية للغة APL تلف حزمة pytest_httpserver.",
-  "entry": "pytest_httpserver_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest_httpserver"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_httpserver"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_httpserver"
+ "name": "pytest_httpserver",
+ "package": "pytest_httpserver",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_httpserver للغة APL",
+ "description": "مكتبة pytest_httpserver للغة APL. كلمات عربية للغة APL تلف حزمة pytest_httpserver.",
+ "entry": "pytest_httpserver_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest_httpserver"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_httpserver"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_httpserver"
 }
