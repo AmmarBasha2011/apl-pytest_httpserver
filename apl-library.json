@@ -3,7 +3,7 @@
  "package": "pytest_httpserver",
  "version": "1.0.0",
  "title": "مكتبة pytest_httpserver للغة APL",
- "description": "مكتبة pytest_httpserver للغة APL. كلمات عربية للغة APL تلف حزمة pytest_httpserver.",
+ "description": "خادم HTTP وهمي داخل الاختبارات بأسماء عربية: الطلبات والاستجابات.",
  "entry": "pytest_httpserver_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
